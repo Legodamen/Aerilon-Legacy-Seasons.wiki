@@ -2,6 +2,12 @@
 
 # Players
 
+| Legacy Members |     |     |     |
+| --- | --- | --- | --- |
+| Shawncraft20 | ![Legacy Head Shawncraft20's](https://github.com/Legodamen/Aerilon-Legacy-Seasons/assets/69095414/d43746bf-5ba9-421d-9182-8b87d99391e4) | ChriseygamingYT | No Image |
+
+
+
 | Legacy Members |     |
 | --- | --- |
 | Shawncraft20 | ![Legacy Head Shawncraft20's](https://github.com/Legodamen/Aerilon-Legacy-Seasons/assets/69095414/d43746bf-5ba9-421d-9182-8b87d99391e4) |
