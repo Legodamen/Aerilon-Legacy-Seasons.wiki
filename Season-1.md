@@ -17,13 +17,16 @@
 
 
 
+![image](https://github.com/Legodamen/Aerilon-Legacy-Seasons/assets/69095414/0d14abf9-349a-44cf-b4a7-ab38be2aaba4)
+
+
+
+
+![image](https://github.com/Legodamen/Aerilon-Legacy-Seasons/assets/69095414/f443028f-e9ec-440e-9c96-5394b4d013ec)
 
 
 
 
 
-
-
-
-
+![image](https://github.com/Legodamen/Aerilon-Legacy-Seasons/assets/69095414/2ab41bac-7310-45d8-804f-ffba575de1db)
 
