@@ -14,6 +14,9 @@
 | CowboyRende | ![Legacy Head Rende's](https://github.com/Legodamen/Aerilon-Legacy-Seasons/assets/69095414/213f4500-2f0f-4d7b-ae43-48a36f96d214) | _SebTheIdiot_ | ![Legacy Head Seb's](https://github.com/Legodamen/Aerilon-Legacy-Seasons/assets/69095414/b829ebca-c355-4bd0-92c9-0b04c5a81f9d) |
 | legodamen | ![Legacy Head Legodamen's](https://github.com/Legodamen/Aerilon-Legacy-Seasons/assets/69095414/5c93d16c-e9f3-41cc-8fe9-4966cb536fce) |     |       |
 
+# About
+![image](https://github.com/Legodamen/Aerilon-Legacy-Seasons/assets/69095414/2ab41bac-7310-45d8-804f-ffba575de1db)
+
 
 
 
@@ -28,5 +31,5 @@
 
 
 
-![image](https://github.com/Legodamen/Aerilon-Legacy-Seasons/assets/69095414/2ab41bac-7310-45d8-804f-ffba575de1db)
+
 
